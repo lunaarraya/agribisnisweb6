@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prodi Agribisnis - Beranda</title>
+  <link rel="icon" type="images/png" href="images/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="reveal">
+    <div class="logo-title">
+      <img src="images/logo.png" alt="Logo UIN">
+      <div class="site-text">
+        <h1>Program Studi Agribisnis</h1>
+        <p>Universitas Islam Negeri Syarif Hidayatullah Jakarta</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="kurikulum.html">Kurikulum</a></li>
+        <li><a href="galeri.html">Galeri & Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-green slide-in">
+      <div class="hero-text">
+        <h2>Selamat Datang di Program Studi Agribisnis</h2>
+        <p>Menyiapkan lulusan agribisnis yang kompeten, inovatif, dan berjiwa sosial.</p>
+      </div>
+    </section>
+
+    <section class="visi-misi container reveal">
+      <div class="visi">
+        <h3>Visi</h3>
+        <p>Menjadi Program Studi yang unggul secara nasional dan diakui internasional dalam bidang agribisnis perkotaan melalui fondasi ke-Islaman dan ke-Indonesiaan pada tahun 2025.</p>
+      </div>
+
+      <div class="misi">
+        <h3>Misi</h3>
+        <ol>
+          <li>Melaksanakan pendidikan dan pengajaran dalam bidang agribisnis perkotaan untuk menghasilkan sarjana yang memenuhi keunggulan dan kompetitif global.</li>
+          <li>Memberikan landasan moral dan spiritual terhadap pengembangan ilmu pengetahuan dan teknik di bidang agribisnis perkotaan.</li>
+          <li>Melaksanakan penelitian di bidang agribisnis perkotaan yang bermanfaat bagi peningkatan kesejahteraan umat.</li>
+          <li>Memberikan kontribusi dalam peningkatan kualitas hidup dan pengembangan umat khususnya pelaku agribisnis melalui pola pengabdian masyarakat.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-box reveal">
+    <div class="footer-inner container">
+      <hr class="footer-sep">
+      <div class="footer-content">
+        <p><strong>Program Studi Agribisnis</strong><br>Universitas Islam Negeri Syarif Hidayatullah Jakarta<br>Email: agribisnis@uin.ac.id</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a> |
+          <a href="#" aria-label="Facebook">Facebook</a> |
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+      <p class="copy">&copy; <span id="year"></span> Prodi Agribisnis UIN</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+        } else {
+          e.target.classList.remove('visible');
+        }
+      });
+    }, {threshold: 0.15});
+    reveals.forEach(r => io.observe(r));
+  </script>
+</body>
+</html>

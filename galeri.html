@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galeri & Kontak - Prodi Agribisnis</title>
+  <link rel="icon" type="images/png" href="images/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="reveal">
+    <div class="logo-title">
+      <img src="images/logo.png" alt="Logo UIN">
+      <div class="site-text">
+        <h1>Program Studi Agribisnis</h1>
+        <p>Universitas Islam Negeri Syarif Hidayatullah Jakarta</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="kurikulum.html">Kurikulum</a></li>
+        <li><a href="galeri.html" class="active">Galeri & Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="galeri reveal">
+      <h2>Galeri Kegiatan Prodi</h2>
+      <div class="grid-gallery">
+        <figure class="gallery-item">
+          <img src="images/k1.jpg" alt="Kegiatan 1" data-index="1">
+          <figcaption class="hover-title">Lulus dari Agribisnis, mau kemana?</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/k2.jpg" alt="Kegiatan 2" data-index="2">
+          <figcaption class="hover-title">PBAK 2025 Fakultas Sains dan Teknologi</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/k3.jpg" alt="Kegiatan 3" data-index="3">
+          <figcaption class="hover-title">Seminar Nasional GANTARI 2025</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="kontak reveal">
+      <h2>Hubungi Kami</h2>
+      <form>
+        <label>Nama</label>
+        <input type="text" required>
+        <label>Email</label>
+        <input type="email" required>
+        <label>Pesan</label>
+        <textarea rows="5" required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Modal (tema terang) -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Tutup">&times;</button>
+      <div class="modal-content">
+        <h3 id="modal-title"></h3>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-box reveal">
+    <div class="footer-inner container">
+      <hr class="footer-sep">
+      <div class="footer-content">
+        <p><strong>Program Studi Agribisnis</strong><br>Universitas Islam Negeri Syarif Hidayatullah Jakarta<br>Email: agribisnis@uin.ac.id</p>
+        <div class="socials">
+          <a href="#">Instagram</a> |
+          <a href="#">Facebook</a> |
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+      <p class="copy">&copy; <span id="year"></span> Prodi Agribisnis UIN</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const captions = {
+      1: {
+        title: "Lulus dari Agribisnis, mau kemana?",
+        text: `Prodi Agribisnis telah sukses menyelenggarakan kegiatan stadium general yang bertujuan untuk memberikan gambaran peta karir setelah lulus dari agribisnis dengan mengundang narasumber Pimpinan Kerjasama Operasi Sucofindo-Surveyor Indonesia, dan Presiden Direktur Bank BCA Syariah.`
+      },
+      2: {
+        title: "PBAK 2025 FAKULTAS SAINS DAN TEKNOLOGI UIN JAKARTA",
+        text: `PBAK 2025 Fakultas Sains dan Teknologi (FST) UIN Syarif Hidayatullah Jakarta sukses menggelar PBAK 2025 pada 27-29 Agustus 2025 dengan tema "From Unity We Rise, Through Values We Lead". Kegiatan berisi sambutan pimpinan, materi akademik dan kemahasiswaan, serta pengumuman prestasi yang menobatkan FST sebagai Juara Umum UIN X Forsa dan Lomba Karya Ilmiah PTKIN se-Indonesia. Rangkaian ditutup dengan Penurunan Umbul-umbul sebagai simbol solidaritas mahasiswa baru, menandai awal perjalanan mereka di FST UIN Jakarta.`
+      },
+      3: {
+        title: "SEMINAR NASIONAL GANTARI 2025",
+        text: `Himpunan Mahasiswa Jurusan (HMI) Agribisnis UIN Jakarta menggelar Seminar Nasional GANTARI (Gebyar Ajang Tani Inspiratif) 2025 di Auditorium Harun Nasution dalam rangka memperingati Hari Tani Nasional ke-65. Dengan tema "Peran Strategis Generasi Muda terhadap Swasembada Pangan Menuju Indonesia Emas," acara ini menghadirkan pakar dan praktisi pertanian dari Bapperias, HKTI, Dinas Ketahanan Pangan, dan sektor industri. Para narasumber membahas tantangan ketahanan pangan, pentingnya inovasi teknologi, serta peran generasi muda dalam modernisasi pertanian. Melalui kegiatan ini, HMJ Agribisnis UIN Jakarta menegaskan komitmennya memperkuat sinergi antara akademisi, pemerintah, dan pelaku usaha menuju ketahanan pangan berkelanjutan dan Indonesia Emas 2045.`
+      }
+    };
+
+    // Modal handling
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modal-title');
+    const modalBody = document.getElementById('modal-body');
+    const closeBtn = document.querySelector('.modal-close');
+
+    function openModal(index) {
+      const d = captions[index];
+      modalTitle.textContent = d.title;
+      modalBody.textContent = d.text;
+      modal.setAttribute('aria-hidden', 'false');
+      modal.classList.add('open');
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        const idx = img.getAttribute('data-index');
+        openModal(idx);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visible');
+        else e.target.classList.remove('visible');
+      });
+    }, {threshold: 0.15});
+    reveals.forEach(r => io.observe(r));
+  </script>
+</body>
+</html>

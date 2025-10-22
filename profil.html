@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil - Prodi Agribisnis</title>
+  <link rel="icon" type="images/png" href="images/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      background: #0c7b43;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .logo-title img {
+      width: 60px;
+      height: 60px;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    nav ul li a.active {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0c7b43;
+      border-bottom: 2px solid #0c7b43;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+    }
+
+    .dosen-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      justify-items: center;
+    }
+
+    .dosen-card {
+      text-align: center;
+      background: #f5fff8;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .dosen-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .dosen-card img {
+      width: 200px;
+      height: 266px; /* format potret */
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      background: #0c7b43;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="images/logo.png" alt="Logo UIN">
+      <div class="site-text">
+        <h1>Program Studi Agribisnis</h1>
+        <p>Universitas Islam Negeri Syarif Hidayatullah Jakarta</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html" class="active">Profil</a></li>
+        <li><a href="kurikulum.html">Kurikulum</a></li>
+        <li><a href="galeri.html">Galeri & Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profil">
+      <h2>Sejarah Singkat</h2>
+      <p>
+        Program Studi Agribisnis Universitas Islam Negeri berdiri sebagai bagian dari upaya mewujudkan sumber daya manusia yang unggul di bidang pertanian modern berbasis nilai Islam. 
+        Prodi ini fokus pada ilmu agribisnis dan penerapan teknologi pertanian untuk kemajuan bangsa.
+      </p>
+
+      <h2>Struktur Dosen</h2>
+      <div class="dosen-grid">
+        <div class="dosen-card">
+          <img src="images/dosen1.jpg" alt="Agustina Senjayani">
+          <h4>Agustina Senjayani, M.Si</h4>
+          <p>Pendidikan Kewarganegaraan</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen2.jpg" alt="Dr. Fahriany">
+          <h4>Dr. Fahriany, M.Pd</h4>
+          <p>Bahasa Inggris</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen3.jpg" alt="Hendra Bayu Suseno">
+          <h4>Hendra Bayu Suseno, M.Kom</h4>
+          <p>Literasi Digital</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen4.jpg" alt="Ir. Armaeni Dwi Humaerah">
+          <h4>Ir. Armaeni Dwi Humaerah, M.Si</h4>
+          <p>Pengantar Ilmu Pertanian</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen5.jpg" alt="Dr. Tien Rohmatin">
+          <h4>Dr. Tien Rohmatin, M.A.</h4>
+          <p>Studi Islam</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen6.jpg" alt="Prof. Dr. Achmad Tjachja Nugraha">
+          <h4>Prof. Dr. Achmad Tjachja Nugraha, M.P</h4>
+          <p>Pengantar Ilmu Ekonomi</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen7.jpg" alt="Dr. Nunuk Adiarni">
+          <h4>Dr. Nunuk Adiarni, MM</h4>
+          <p>Dasar Komunikasi Agribisnis</p>
+        </div>
+        <div class="dosen-card">
+          <img src="images/dosen8.jpg" alt="Dadang Nuryaman">
+          <h4>Dadang Nuryaman, MA</h4>
+          <p>Praktik Qira'ah dan Ibadah</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Program Studi Agribisnis</strong><br>
+    Universitas Islam Negeri Syarif Hidayatullah Jakarta<br>
+    Email: agribisnis@uinjkt.ac.id</p>
+    <p>&copy; <span id="year"></span> Prodi Agribisnis UIN</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
